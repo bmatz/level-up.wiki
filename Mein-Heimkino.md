@@ -67,6 +67,11 @@ Moechte man mehr als einfach nur Filme/Serien auf die Leinwand werfen - muss man
 Will man den Blu-Ray Player, einen Chrome-cast oder Apple-TV, und eine Konsole ueber den Beamer parallel betreiben so sollte man sich ernsthaft Gedanken ueber eine Endstufe machen - Respektiv einen A/V Receiver. A/V Receiver verfeugen ueber mehrere Eingaenge. Sie dienen als Verstaerker sowohl fuer Ton und Bild. Ein A/V Receiver laesst sich jedoch in der Regel mit einem Standard-PC Boxenset nicht mehr betreiben. Hier kauft man dann seperat Boxen fuer Front/Center/Rear und Subwoover bei einem Hersteller seines Vertrauens.
 
 ###Nichts ueberstuerzen
-Auch wenn man sein Heimkino lieber Gestern als Morgen haette sollte man sich zeit lassen. Man kann so Fehler machen. Positionen fuer Beamer/Leinwand falsch bestimmen. Kabellaengen falsch bemessen. Oder bei der Recherche nach passenden Endgeraeten einfach was ueberlesen.
+Auch wenn man sein Heimkino lieber Gestern als Morgen haette sollte man sich zeit lassen.
 
-Ich habe es selber fast uberstuerzt, aber doch noch retzeitig eingesehen das sich das als Privatprojekt eher eignet.
+Man kann so viele Fehler machen.
+- Positionen fuer Beamer/Leinwand falsch bestimmen
+- Kabellaengen falsch bemessen
+- Oder bei der Recherche nach passenden Endgeraeten einfach was ueberlesen
+
+Ich habe es selber fast uberstuerzt, aber doch noch retzeitig eingesehen das sich das als Privatprojekt eher eignet als eine Aktion die an 2 Wochenden erledigt wird. 
