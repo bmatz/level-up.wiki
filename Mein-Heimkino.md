@@ -2,14 +2,14 @@
 
 _Die wichtigsten Punkte beim einrichten eines Heimkinos sind die Positionen des Beamers und der Leinwand und die Lichtverhaeltnisse._
 
-- Der Raum
-- Beamer
-- Leinwand
-- Lichtverhaeltnisse
-- Sound
-- Verkabelung
-- Mehr als einfach nur Heimkino
-- Nichts ueberstuerzen
+- [Der Raum](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#der-raum)
+- [Beamer](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#beamer)
+- [Leinwand](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#leinwand)
+- [Lichtverhaeltnisse](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#lichtverhaeltnisse)
+- [Sound](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#sound)
+- [Verkabelung](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#verkabelung)
+- [Mehr als einfach nur Heimkino](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#mehr-als-einfach-nur-heimkino)
+- [Nichts ueberstuerzen](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#nichts-ueberstuerzen)
 
 ###Der Raum
 Kenne den Raum in dem das Heimkino eingerichtet wird sehr gut. Wo soll der Beamer aufgestellt oder Montiert werden? Montage an der Decke? Steht der Beamer auf einen Projektionstisch? Oder steht er auf entsprechender Hoehe an der Wand auf einer  extra montierten ablagen.
