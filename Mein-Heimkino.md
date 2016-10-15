@@ -33,6 +33,8 @@ Viele Beamer kommen mit einer Softwareloesung um minimale Verformungen zu behebe
 
 Meine Leinwand ist direkt ueber meinem Fenster montiert und hat eine Bildhoehe von ca 1.20m ich moechte sie aber weiter als 1.20m nach unten ziehen koennen da das bild sonst mitten im Fenster haengt und unter der Leinwand noch reichlich Fenster vorahanden waehre was natuerlich auch Licht von der genau falschen Seite einfallen lassen wuerde.
 
+Man findet an Leinwaenden auch sogenannte _Gain_ angaben. Darueber muss man sich als Normalsterbliche keine Gedanken machen. Wenn der Raum nicht fuer die Lichtverhaeltnisse perfekt arrangiert wird brauch man sich den Kopf ueber 1.0 oder 1.2 Gain nicht zerbrechen. Perfekt arrangiert soll bedeuten dass der Raum als ganzes im Dunkel gehalten wird, also Dunkle Waende, Boden etc.
+
 ###Lichtverhaeltnisse
 Umso duenkler man den Raum hat umso weniger hell muss ein Beamer laufen was der Lebensdauer der Lampe gut tut.
 
