@@ -58,13 +58,17 @@ Blu-Ray Player sind nicht mehr teuer. Fuer 100+ Euro kommt man an einen 4k/3D Pl
 Das Bild muss in den Beamer. Der Ton Muss in die Boxen. Alles will Strom.
 
 Selbst in einem kleinen 15 quadratmeter Raum koennen leicht einzel-kabellaengen von 7-12 Meter anfallen.
+
 Hier lieber 3 mal ausmessen. Bevor dann ein HDMI Kabel 20cm zu Kurz ist.
-Man will vielleicht auch nicht das die Kabel nur am Bodenherumliegen, was einen auf dauer nerven kann. Dann muessen Kabel am Tuerrahmen entlang oder under Bodenschienen (wenn moeglich) gelegt werden. Das kann Kabellaengen natuerlich in die laenge ziehen. Das Anbringen von Kabelschaechten um das Raumbild sauber zu halten ist zwar Aufwand, zahlt sich aber aus.
+
+Man will vielleicht auch nicht das die Kabel nur am Boden herumliegen, was einen auf dauer nerven kann. Dann muessen Kabel am Tuerrahmen entlang oder under Bodenschienen (wenn moeglich) gelegt werden. Das kann Kabellaengen natuerlich in die laenge ziehen. Das Anbringen von Kabelschaechten um das Raumbild sauber zu halten ist zwar Aufwand, zahlt sich aber aus.
 
 ###Mehr als einfach nur Heimkino
 Moechte man mehr als einfach nur Filme/Serien auf die Leinwand werfen - muss man mehr geld einwerfen, ausser man steckt gerne Anschluesse herum.
 
-Will man den Blu-Ray Player, einen Chrome-cast oder Apple-TV, und eine Konsole ueber den Beamer parallel betreiben so sollte man sich ernsthaft Gedanken ueber eine Endstufe machen - Respektiv einen A/V Receiver. A/V Receiver verfeugen ueber mehrere Eingaenge. Sie dienen als Verstaerker sowohl fuer Ton und Bild. Ein A/V Receiver laesst sich jedoch in der Regel mit einem Standard-PC Boxenset nicht mehr betreiben. Hier kauft man dann seperat Boxen fuer Front/Center/Rear und Subwoover bei einem Hersteller seines Vertrauens.
+Will man den Blu-Ray Player, einen Chrome-cast oder Apple-TV, und eine Konsole ueber den Beamer parallel betreiben so sollte man sich ernsthaft Gedanken ueber eine Endstufe machen - Respektiv einen A/V Receiver.
+
+A/V Receiver verfeugen ueber mehrere Eingaenge. Sie dienen als Verstaerker sowohl fuer Ton und Bild. Ein A/V Receiver laesst sich jedoch in der Regel mit einem Standard-PC Boxenset nicht mehr betreiben. Hier kauft man dann seperat Boxen fuer Front/Center/Rear und Subwoover bei einem Hersteller seines Vertrauens.
 
 ###Nichts ueberstuerzen
 Auch wenn man sein Heimkino lieber Gestern als Morgen haette sollte man sich zeit lassen.
