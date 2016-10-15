@@ -1,0 +1,45 @@
+#Mein Heimkino
+
+_Die wichtigsten Punkte beim einrichten eines Heimkinos sind die Positionen des Beamers und der Leinwand und die Lichtverhaeltnisse._
+
+- Der Raum
+- Beamer
+- Leinwand
+- Lichtverhaeltnisse
+- Sound
+- Verkabelung
+- Mehr als einfach nur Heimkino
+- Nichts ueberstuerzen
+
+###Der Raum
+Kenne den Raum in dem das Heimkino eingerichtet wird sehr gut. Wo soll der Beamer aufgestellt oder Montiert werden? Montage an der Decke? Steht der Beamer auf einen Projektionstisch? Oder steht er auf entsprechender Hoehe an der Wand auf einer  extra montierten ablagen.
+
+Selbe ueberlegungen gibt es fuer die Projektionsflaeche bzw. Leinwand. Wandmontage/Deckenmontage  (einfache Rollo, oder motorisch)? Aufstellleinwand? Fix montiert?
+
+Fuer kleine Raeume spielt der Abstand zw. Beamer und Projektionsflaeche weniger eine Rolle. Jeder Beamer wird stressfrei ueber 3-7 Distanz Meter ein sauberes Bild liefern. +-Zoom ist Quasi Standard fuer alle Beamer um das Projezierte Bild auf die Projektionsflaeche anzupassen. Die Perfekten Verhaeltnisse zu schaffen ohne auf Zoom und entsprechende Bildkorrekturen zurueckgugreifen ist dann auch nur echten Enthusiasten vorbehalten.
+
+###Beamer
+Hier gilt es besonders auf ein Feature zu achten. Sollte der Beamer nicht genau mittig zur Projektionsflaeche montiert werden koennen muss er ueber einen Horizontalen Lens-Shift (Bild manuell weiter links/rechts werfen) verfuegen (haben die wenigsten modelle bzw. treibt den preis nach oben). Vertikaler Lens-Shift (Bild weiter rauf/runter werfen) ist in der Regel in jedem Beamer verbaut.
+
+Man kann das Bild des Beamers nicht einfach schraeg von oben links auf die Projektsionflaeche werfen lassen da es zu trapezfoermigen Verformungen des Bildes kommen kann.
+
+Viele Beamer kommen mit einer Softwareloesung um minimale Verformungen zu beheben. Die verzerren das Ausgangsbild jedoch und liefert somit ein schlechteres Ergebnis als ein Lens-Shift (welcher eine Hardwareloesung ist).
+
+###Leinwand
+- Faustregel: 80 - 100 Euro pro Meter Leinwandbreite ergeben eine Brauchbare Leinwand.
+- Die Leinwand sollte in einem Schwarzen Rahmen gefasst sein(besserer Kontrast).
+- Ist es eine montierte Rollo leinwand braucht man eventuell einen Vor.- bzw. Nachzug auf der Leinwand (Bereiche auf der Leinwand die in Schwarzgehalten sind).
+
+Meine Leinwand ist direkt ueber meinem Fenster montiert und hat eine Bildhoehe von ca 1.20m ich moechte sie aber weiter als 1.20m nach unten ziehen koennen da das bild sonst mitten im Fenster haengt und unter der Leinwand noch reichlich Fenster vorahanden waehre was natuerlich auch Licht von der genau falschen Seite einfallen lassen wuerde.
+
+###Lichtverhaeltnisse
+Umso duenkler man den Raum hat umso weniger hell muss ein Beamer laufen was der Lebensdauer der Lampe gut tut.
+
+Ich betreibe meinen Beamer prinzipell im Eco-Modus da ich selbst bei prallem Sonnenschein sehr gut verdunkeln kann.
+
+Beamer Lampen sind nicht billig. Fuer mein Modell muesste ich 200 Euro hinlegen um eine Ersatzlampe zu bekommen. Das sollte einen jedoch nicht abschrecken. Hier stehen mehrere Tausend Stunden an Leistung zur Verfuegung. Mein Cousin hat seinen Beamer seit 2010, betreibt ihn auch immer im ECO Modus (im Keller ist es immer Dunkel) und hat vielleicht 20% der Lebensdauer verbraucht (zumindest am Papier).
+
+- Sound
+- Verkabelung
+- Mehr als einfach nur Heimkino
+- Nichts ueberstuerzen
