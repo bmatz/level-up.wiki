@@ -12,3 +12,10 @@
 - `gcb <branch>` - create branch
 - `gco <commit/branch>` - checkout commit/branch
 - `gst` - status
+- `gaa` - stage all
+- `gb` - list branches
+- `gbl` - blame
+
+`V:\Software\Wichtige Tools>cygwin-setup-x86_64.exe -n -B -l "v:\software\cygwin-installer"`
+
+
