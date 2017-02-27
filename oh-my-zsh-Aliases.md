@@ -16,7 +16,7 @@
 - `gb` - list branches
 - `gbl` - blame
 - `gl` - pull
-- `gc` - commit -v
+- `gcmsg "message"` - commit staged changes with "message"
 - `gm <branch>` - merge branch into current
 - `gmom` - merge master into current
 - `gsta` - stash
