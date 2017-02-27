@@ -15,7 +15,15 @@
 - `gaa` - stage all
 - `gb` - list branches
 - `gbl` - blame
+- `gl` - pull
+- `gc` - commit -v
+- `gm <branch>` - merge branch into current
+- `gmom` - merge master into current
+- `gsta` - stash
+- `gstp` - stash pop
+- `glg` - log
+- `glgp` - another log
+- `glola` - and another log
 
-`V:\Software\Wichtige Tools>cygwin-setup-x86_64.exe -n -B -l "v:\software\cygwin-installer"`
 
 
