@@ -13,7 +13,8 @@
 - `gco <commit/branch>` - checkout commit/branch
 - `gst` - status
 - `gd` - diff
-- `gaa` - stage all
+- `ga` - add/stage
+- `gaa` - add/stage all
 - `gb` - list branches
 - `gbl` - blame
 - `gl` - pull
