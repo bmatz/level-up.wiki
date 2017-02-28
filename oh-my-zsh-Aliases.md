@@ -12,6 +12,7 @@
 - `gcb <branch>` - create branch
 - `gco <commit/branch>` - checkout commit/branch
 - `gst` - status
+- `gd` - diff
 - `gaa` - stage all
 - `gb` - list branches
 - `gbl` - blame
