@@ -22,6 +22,8 @@ git
 - `gbl` - blame
 - `gl` - pull
 - `gcmsg "message"` - commit staged changes with "message"
+- `gc!` - git commit --amend
+- `gca!` - git add --all --amend
 - `gm <branch>` - merge branch into current
 - `gmom` - merge master into current
 - `gsta` - stash
