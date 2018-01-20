@@ -36,6 +36,7 @@ git
 - `ggp` = gitpush
 - `gca` = gitcommitall $*
 - `gap` = gitaddallcommitpush $*
+- `gruo` = git remote get-url origin
 
 Various
 ===
