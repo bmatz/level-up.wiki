@@ -12,7 +12,7 @@ _Die wichtigsten Punkte beim einrichten eines Heimkinos sind die Positionen des 
 - [Mehr als einfach nur Heimkino](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#mehr-als-einfach-nur-heimkino)
 - [Nichts ueberstuerzen](https://github.com/bmatz/level-up/wiki/Mein-Heimkino#nichts-ueberstuerzen)
 
-###D er Raum
+### Der Raum
 Kenne den Raum in dem das Heimkino eingerichtet wird sehr gut. Wo soll der Beamer aufgestellt oder Montiert werden? Montage an der Decke? Steht der Beamer auf einen Projektionstisch? Oder steht er auf entsprechender Hoehe an der Wand auf einer  extra montierten ablagen.
 
 Selbe ueberlegungen gibt es fuer die Projektionsflaeche bzw. Leinwand. Wandmontage/Deckenmontage  (einfache Rollo, oder motorisch)? Aufstellleinwand? Fix montiert?
