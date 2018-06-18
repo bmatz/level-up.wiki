@@ -26,6 +26,12 @@ Man kann das Bild des Beamers nicht einfach schraeg von oben links auf die Proje
 
 Viele Beamer kommen mit einer Softwareloesung um minimale Verformungen zu beheben. Die verzerren das Ausgangsbild jedoch und liefert somit ein schlechteres Ergebnis als ein Lens-Shift (welcher eine Hardwareloesung ist).
 
+Heutzutage sollte man sich nicht mit weniger als einem HD (1920x1080) Beamer abfinden. 4K Beamer sind definitiv noch zu teuer für den normalen Heimgebrauch.
+
+Generell gilt auch - wer an der Marke spart, spart an Qualität und Lebensdauer. Gute Beamer kommen mit einem Eco Modus der in einem Komplett verduckeltem Raum mehr als ausreicht und die Haltbarkeit der Lampe im Beamer stark nach oben schraubt. Umso bekannter die Marke umso besser die Verbauten Linsen. Keine Bildverzerrugen, Knackige farben und Kontrast sind dafür die Belohnung.
+
+Wer einen 3D Beamer haben will muss auch garnicht viel mehr in die Tasche greifen als für einen Non-3D Beamer. Aber die Benötigten Brillen sind in der Regel seperat zu Kaufen. Auch hier sollte man nicht in Recherche sparen umd Perfekt auf einander abgestimmte Geräte, also Beamer und Brillen zu bekommen.
+
 ### Leinwand
 - Faustregel: 80 - 100 Euro pro Meter Leinwandbreite ergeben eine Brauchbare Leinwand.
 - Die Leinwand sollte in einem Schwarzen Rahmen gefasst sein(besserer Kontrast).
